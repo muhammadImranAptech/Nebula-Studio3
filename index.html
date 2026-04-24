@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Nebula | Modern Multi-Page Website</title>
+    <link rel="stylesheet" href="home.css">
+    <!-- Google Fonts & Font Awesome 6 -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+</head>
+<body>
+
+<div class="navbar">
+    <div class="nav-container">
+        <div class="logo" id="logoHomeBtn">
+            <i class="fas fa-feather-alt"></i> Nebula<span style="font-weight:400"> Studio</span>
+        </div>
+        <ul class="nav-links">
+            <li><button class="nav-btn" id="homeNavBtn"><i class="fas fa-home"></i> Home</button></li>
+            <li><button class="nav-btn" id="aboutNavBtn"><i class="fas fa-compass"></i> About</button></li>
+            <li><button class="nav-btn" id="contactNavBtn"><i class="fas fa-envelope"></i> Contact</button></li>
+        </ul>
+    </div>
+</div>
+
+<div class="container pages-wrapper">
+    <!-- ================= HOME PAGE ================= -->
+    <div id="homePage" class="page active-page">
+        <div class="hero">
+            <h1>Ignite your digital presence</h1>
+            <div class="tagline">Modern elegance meets meaningful interaction. Crafted with passion & precision.</div>
+        </div>
+        <div class="grid-2col">
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-meteor"></i></div>
+                <h3>Creative Direction</h3>
+                <p>We blend art and strategy to craft immersive brand stories that resonate deeply with your audience.</p>
+                <button class="btn-glow" id="exploreHomeBtn">Explore <i class="fas fa-arrow-right"></i></button>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-cube"></i></div>
+                <h3>Web Innovation</h3>
+                <p>Cutting-edge interfaces, smooth interactions, and futuristic designs. Built for performance and beauty.</p>
+                <button class="btn-glow" id="learnHomeBtn">Learn More <i class="fas fa-sparkles"></i></button>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-hand-sparkles"></i></div>
+                <h3>Tailored Experience</h3>
+                <p>Every detail matters. We create bespoke solutions that feel like home — elegant, intuitive, fast.</p>
+                <button class="btn-glow" id="contactFromHomeBtn">Get in touch <i class="fas fa-heart"></i></button>
+            </div>
+        </div>
+        <div class="glass-card" style="margin-top: 3rem; text-align: center;">
+            <i class="fas fa-quote-left" style="font-size: 2rem; color: #7c6ba5; opacity: 0.6;"></i>
+            <p style="font-size: 1.25rem; max-width: 80%; margin: 1rem auto;">"Limitless creativity meets flawless execution — your story, elevated."</p>
+            <span style="font-weight: 500;">— Nebula Studio</span>
+        </div>
+    </div>
+
+    <!-- ================= ABOUT PAGE ================= -->
+    <div id="aboutPage" class="page">
+        <div class="hero" style="padding-bottom: 0;">
+            <h1>About Nebula</h1>
+            <div class="tagline">We're dreamers, builders, and digital storytellers.</div>
+        </div>
+        <div class="about-grid">
+            <div class="about-text glass-card">
+                <h2><i class="fas fa-star-of-life" style="margin-right: 10px;"></i> Our Philosophy</h2>
+                <p style="margin: 1rem 0 1.2rem; font-size: 1.05rem;">Founded in 2024, Nebula Studio exists at the intersection of aesthetic excellence and technical innovation. We believe design should evoke emotion, and code should feel invisible — together they create magic.</p>
+                <p>Our multidisciplinary team brings decades of experience from leading creative agencies, and we pour that knowledge into every pixel. We don't just build websites; we craft digital sanctuaries that reflect your unique identity.</p>
+                <button class="btn-glow" id="aboutContactBtn" style="margin-top: 2rem;"><i class="fas fa-comments"></i> Connect with us</button>
+            </div>
+            <div class="about-stats glass-card">
+                <h3><i class="fas fa-chart-line"></i> Milestones</h3>
+                <div class="stat-item">
+                    <div class="stat-number">150+</div>
+                    <div>Projects delivered</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">98%</div>
+                    <div>Client satisfaction</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">24/7</div>
+                    <div>Creative support</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number"><i class="fas fa-globe"></i> Global</div>
+                    <div>Clients in 30+ countries</div>
+                </div>
+            </div>
+        </div>
+        <div style="display: flex; justify-content: center; gap: 2rem; flex-wrap: wrap; margin: 2rem 0;">
+            <div style="background: #ffffffaa; border-radius: 28px; padding: 1rem 1.8rem;"><i class="fab fa-figma"></i> Figma Expert </div>
+            <div style="background: #ffffffaa; border-radius: 28px; padding: 1rem 1.8rem;"><i class="fab fa-react"></i> React & Vue </div>
+            <div style="background: #ffffffaa; border-radius: 28px; padding: 1rem 1.8rem;"><i class="fas fa-palette"></i> UI/UX Soul </div>
+        </div>
+    </div>
+
+    <!-- ================= CONTACT PAGE ================= -->
+    <div id="contactPage" class="page">
+        <div class="hero">
+            <h1>Let's talk creative</h1>
+            <div class="tagline">Got a project? An idea? Or simply want to say hello — we'd love to hear from you.</div>
+        </div>
+
+        <div class="contact-form glass-card" style="max-width: 750px; margin: 0 auto;">
+            <div class="input-group">
+                <label><i class="fas fa-user"></i> Full name</label>
+                <input type="text" id="contactName" placeholder="Alex Morgan" autocomplete="off">
+            </div>
+            <div class="input-group">
+                <label><i class="fas fa-envelope"></i> Email address</label>
+                <input type="email" id="contactEmail" placeholder="hello@example.com">
+            </div>
+            <div class="input-group">
+                <label><i class="fas fa-comment-dots"></i> Message</label>
+                <textarea rows="4" id="contactMsg" placeholder="Tell us about your vision..."></textarea>
+            </div>
+            <button class="submit-btn" id="sendMessageBtn"><i class="fas fa-paper-plane"></i> Send message</button>
+            <div id="formFeedback" style="font-size: 0.9rem; text-align: center;"></div>
+        </div>
+
+        <div class="contact-info">
+            <div class="contact-badge"><i class="fas fa-map-marker-alt"></i> San Francisco / Remote</div>
+            <div class="contact-badge"><i class="fas fa-phone-alt"></i> +1 (415) 867·5309</div>
+            <div class="contact-badge"><i class="fas fa-at"></i> hello@nebulastudio.com</div>
+        </div>
+        <div style="text-align: center; margin-top: 2.5rem;">
+            <i class="fab fa-twitter"></i>  ·  <i class="fab fa-instagram"></i>  ·  <i class="fab fa-linkedin-in"></i>  ·  <i class="fab fa-github"></i>
+            <p style="margin-top: 1rem; opacity: 0.7;">Follow us for daily inspiration</p>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <p>© 2025 Nebula Studio — Boundless creativity. All rights reserved.</p>
+</footer>
+<div id="toastMsg" class="toast-msg"></div>
+
+<script>
+    // ---------- PAGE SWITCHING LOGIC (working buttons) ----------
+    const homePage = document.getElementById('homePage');
+    const aboutPage = document.getElementById('aboutPage');
+    const contactPage = document.getElementById('contactPage');
+
+    const homeBtn = document.getElementById('homeNavBtn');
+    const aboutBtn = document.getElementById('aboutNavBtn');
+    const contactBtn = document.getElementById('contactNavBtn');
+    const logoBtn = document.getElementById('logoHomeBtn');
+
+    // helper to show page and update active button style
+    function showPage(pageId) {
+        // hide all pages
+        homePage.classList.remove('active-page');
+        aboutPage.classList.remove('active-page');
+        contactPage.classList.remove('active-page');
+        
+        if (pageId === 'home') {
+            homePage.classList.add('active-page');
+            setActiveNavButton(homeBtn);
+        } else if (pageId === 'about') {
+            aboutPage.classList.add('active-page');
+            setActiveNavButton(aboutBtn);
+        } else if (pageId === 'contact') {
+            contactPage.classList.add('active-page');
+            setActiveNavButton(contactBtn);
+        }
+        // scroll to top for better UX
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function setActiveNavButton(activeButton) {
+        const allNavBtns = [homeBtn, aboutBtn, contactBtn];
+        allNavBtns.forEach(btn => {
+            btn.classList.remove('active');
+        });
+        activeButton.classList.add('active');
+    }
+
+    // event listeners for navigation
+    homeBtn.addEventListener('click', () => showPage('home'));
+    aboutBtn.addEventListener('click', () => showPage('about'));
+    contactBtn.addEventListener('click', () => showPage('contact'));
+    if(logoBtn) logoBtn.addEventListener('click', () => showPage('home'));
+
+    // additional buttons inside components that redirect to pages (working)
+    const exploreHomeBtn = document.getElementById('exploreHomeBtn');
+    if(exploreHomeBtn) exploreHomeBtn.addEventListener('click', () => showPage('about'));   // explore leads to about
+    const learnHomeBtn = document.getElementById('learnHomeBtn');
+    if(learnHomeBtn) learnHomeBtn.addEventListener('click', () => showPage('about'));
+    const contactFromHomeBtn = document.getElementById('contactFromHomeBtn');
+    if(contactFromHomeBtn) contactFromHomeBtn.addEventListener('click', () => showPage('contact'));
+    
+    const aboutContactBtn = document.getElementById('aboutContactBtn');
+    if(aboutContactBtn) aboutContactBtn.addEventListener('click', () => showPage('contact'));
+
+    // set initial active button on load (home)
+    setActiveNavButton(homeBtn);
+    
+    // ----- CONTACT FORM VALIDATION & TOAST + RESET -----
+    const sendBtn = document.getElementById('sendMessageBtn');
+    const nameInput = document.getElementById('contactName');
+    const emailInput = document.getElementById('contactEmail');
+    const msgInput = document.getElementById('contactMsg');
+    const formFeedback = document.getElementById('formFeedback');
+    const toast = document.getElementById('toastMsg');
+
+    function showToast(message, isError = false) {
+        toast.textContent = message;
+        toast.style.backgroundColor = isError ? '#b22234dd' : '#1f2b38e6';
+        toast.style.opacity = '1';
+        setTimeout(() => {
+            toast.style.opacity = '0';
+        }, 3000);
+    }
+
+    function validateEmail(email) {
+        return /^[^\s@]+@([^\s@.,]+\.)+[^\s@.,]{2,}$/i.test(email);
+    }
+
+    sendBtn.addEventListener('click', (e) => {
+        e.preventDefault();
+        const name = nameInput.value.trim();
+        const email = emailInput.value.trim();
+        const message = msgInput.value.trim();
+        
+        if(!name) {
+            formFeedback.innerHTML = '<span style="color:#c0392b;"><i class="fas fa-exclamation-circle"></i> Please enter your name.</span>';
+            showToast('❌ Name is required', true);
+            return;
+        }
+        if(!email) {
+            formFeedback.innerHTML = '<span style="color:#c0392b;"><i class="fas fa-exclamation-circle"></i> Email address missing.</span>';
+            showToast('📧 Email is required', true);
+            return;
+        }
+        if(!validateEmail(email)) {
+            formFeedback.innerHTML = '<span style="color:#c0392b;"><i class="fas fa-envelope"></i> Enter a valid email (e.g., name@domain.com).</span>';
+            showToast('⚠️ Invalid email format', true);
+            return;
+        }
+        if(!message) {
+            formFeedback.innerHTML = '<span style="color:#c0392b;"><i class="fas fa-feather-alt"></i> Message cannot be empty.</span>';
+            showToast('💬 Please write a message', true);
+            return;
+        }
+        
+        // success simulation
+        formFeedback.innerHTML = '<span style="color:#2c5f2d;"><i class="fas fa-check-circle"></i> ✨ Message sent! We’ll reach out shortly.</span>';
+        showToast('🎉 Thank you! Your message reached our creative team.', false);
+        // clear fields after small delay
+        setTimeout(() => {
+            nameInput.value = '';
+            emailInput.value = '';
+            msgInput.value = '';
+            setTimeout(() => {
+                if(formFeedback.innerHTML.includes('sent')) {
+                    formFeedback.innerHTML = '';
+                }
+            }, 2000);
+        }, 400);
+    });
+    
+    // optional: reset feedback when typing
+    [nameInput, emailInput, msgInput].forEach(field => {
+        field.addEventListener('input', () => {
+            if(formFeedback.innerHTML) formFeedback.innerHTML = '';
+        });
+    });
+    
+    // smooth active state also for any extra custom clicks (already set)
+    // extra safety: if anyone clicks on contact from home button – done.
+    console.log('🚀 Website fully interactive: Home, About, Contact with working navigation and beautified UI');
+</script>
+</body>
+</html>
+</body>
+</html>
